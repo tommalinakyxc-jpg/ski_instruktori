@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rezervace – SnowPro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGAČNÍ LIŠTA -->
+
+<header>
+    <div class="logo">❄ SnowPro</div>
+
+    <nav>
+        <a href="index.html">🏠 Domů</a>
+        <a href="lekce.html">🎿 Lekce</a>
+        <a href="cenik.html">💰 Ceník</a>
+        <a href="rezervace.html" class="active">📅 Rezervace</a>
+    </nav>
+</header>
+
+
+<!-- NADPIS STRÁNKY -->
+
+<div class="page-title">
+    <h1>Rezervace lyžařské lekce</h1>
+    <p>Vyber si svoji lekci a rezervuj si termín.</p>
+</div>
+
+
+<!-- REZERVAČNÍ FORMULÁŘ -->
+
+<section>
+
+    <h2>Vyplň rezervační formulář</h2>
+
+    <form action="https://formsubmit.co/tommalinakyxc@gmail.com" method="POST">
+
+    <input type="hidden" name="_subject" value="Nova rezervace SnowPro">
+    <input type="hidden" name="_template" value="table">
+
+    <label>Jméno a příjmení</label>
+    <input type="text" name="jmeno" required>
+
+    <label>E-mail</label>
+    <input type="email" name="email" required>
+
+    <label>Telefon</label>
+    <input type="tel" name="telefon" required>
+
+    <label>Typ lekce</label>
+    <select name="uroven" required>
+        <option value="">Vyber úroveň</option>
+        <option value="Zacatecnik">Začátečník</option>
+        <option value="Mirne pokrocily">Mírně pokročilý</option>
+        <option value="Pokrocily">Pokročilý</option>
+    </select>
+
+    <label>Druh výuky</label>
+    <select name="vyuka" required>
+        <option value="">Vyber druh výuky</option>
+        <option value="Individualni">Individuální lekce</option>
+        <option value="Skupinova">Skupinová lekce</option>
+        <option value="Celodenni">Celodenní výuka</option>
+    </select>
+
+    <label>Počet osob</label>
+    <input type="number" name="pocet_osob" min="1" max="10" value="1" required>
+
+    <label>Datum lekce</label>
+    <input type="date" name="datum" required>
+
+    <label>Preferovaný čas</label>
+    <input type="time" name="cas" required>
+
+    <label>Další informace</label>
+    <textarea name="zprava" rows="5"></textarea>
+
+    <button type="submit" class="btn">Odeslat rezervaci</button>
+
+</form>
+
+
+    <!-- KONTAKTNÍ INFORMACE -->
+
+    <div class="info">
+
+        <h3>Potřebuješ poradit?</h3>
+
+        <p>
+            Pokud máš nějaké otázky ohledně rezervace,
+            neváhej nás kontaktovat.
+        </p>
+
+        <p>
+            <strong>E-mail:</strong>
+            tommalinakyxc@gmail.com
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- PATIČKA -->
+
+<footer>
+    <p>© 2026 SnowPro – Lyžařská škola</p>
+    <p>Kontakt: tommalinakyxc@gmail.com</p>
+    <p>Užij si zimu naplno! ❄</p>
+</footer>
+
+</body>
+</html>
